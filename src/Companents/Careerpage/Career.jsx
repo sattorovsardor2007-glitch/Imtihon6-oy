@@ -1,5 +1,9 @@
 import React from "react";
+<<<<<<< HEAD
 import Header from "../Companypage/Header";
+=======
+import Header from "../Companypage/header";
+>>>>>>> 5bcb331f30fe368a179bd12f550a0de33222f443
 import Section1careerpage from "./Section1careerpage";
 import Section2careerpage from "./Section2careerpage";
 import Section3careerpage from "./Section3careerpage";
