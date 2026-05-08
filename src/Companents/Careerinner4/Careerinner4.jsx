@@ -1,0 +1,22 @@
+import React from "react";
+import Section1inner4 from "./Section1inner4";
+import Section2inner1 from "../Careerinner1/Section2inner1";
+import Section3inner1 from "../Careerinner1/Section3inner1";
+import Section4careerpage from "../Careerpage/Section4careerpage";
+import Section7 from "../Companypage/Section7";
+import Header from "../Companypage/header";
+
+function Careerinner4() {
+  return (
+    <>
+      <Header />
+      <Section1inner4 />
+      <Section2inner1 />
+      <Section3inner1 />
+      <Section4careerpage />
+      <Section7 />
+    </>
+  );
+}
+
+export default Careerinner4;

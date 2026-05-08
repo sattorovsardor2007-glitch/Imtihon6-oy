@@ -1,0 +1,4 @@
+@import "tailwindcss";
+.container {
+  @apply max-w-[1940px] mr-auto ml-auto pr-[80px] pl-[80px];
+}
